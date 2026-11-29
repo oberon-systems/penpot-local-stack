@@ -15,6 +15,14 @@ volumes:
 services:
   penpot-frontend:
     image: penpotapp/frontend:2.19.5
+    # nginx resolves its upstreams once at start and exits if the backend is not in DNS yet.
+    restart: on-failure
+    healthcheck:
+      test: [CMD, bash, -c, "exec 3<>/dev/tcp/127.0.0.1/8080"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+      start_period: 2s
     ports:
       - "${PENPOT_HOST:-127.0.0.1}:${PENPOT_PORT:-9001}:8080"
     volumes:
