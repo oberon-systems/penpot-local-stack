@@ -1,3 +1,18 @@
+## 0.1.10 (2026-11-29)
+
+### Bug Fixes
+
+- **compose**: Restart the frontend until the backend resolves
+
+### Build
+
+- **deps**: Bump postgres from 18 to 19 in /config
+- **deps**: Bump commitizen from 4.19.4 to 4.20.1 in the pip group
+- **deps**: Bump the docker-compose group in /config with 5 updates
+- **deps**: Bump https://github.com/igorshubovych/markdownlint-cli
+- **deps**: Bump https://github.com/commitizen-tools/commitizen
+- **deps**: Bump https://github.com/astral-sh/ruff-pre-commit
+
 ## 0.1.9 (2026-11-23)
 
 ### Features
