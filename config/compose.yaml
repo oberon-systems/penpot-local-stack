@@ -60,7 +60,7 @@ services:
       PENPOT_REDIS_URI: redis://penpot-valkey/0
 
   penpot-postgres:
-    image: postgres:18
+    image: postgres:19
     stop_signal: SIGINT
     # Postgres 18+ keeps data in a versioned subdirectory and refuses a mount on data/.
     tmpfs:
