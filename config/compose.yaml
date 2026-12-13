@@ -14,7 +14,7 @@ volumes:
 
 services:
   penpot-frontend:
-    image: penpotapp/frontend:2.19.5
+    image: penpotapp/frontend:2.20.0
     # nginx resolves its upstreams once at start and exits if the backend is not in DNS yet.
     restart: on-failure
     healthcheck:
@@ -36,7 +36,7 @@ services:
       <<: [*flags, *uri]
 
   penpot-backend:
-    image: penpotapp/backend:2.19.5
+    image: penpotapp/backend:2.20.0
     volumes:
       - assets:/opt/data/assets
     depends_on:
@@ -55,10 +55,10 @@ services:
       PENPOT_TELEMETRY_ENABLED: "false"
 
   penpot-mcp:
-    image: penpotapp/mcp:2.19.5
+    image: penpotapp/mcp:2.20.0
 
   penpot-exporter:
-    image: penpotapp/exporter:2.19.5
+    image: penpotapp/exporter:2.20.0
     depends_on:
       penpot-valkey:
         condition: service_healthy
