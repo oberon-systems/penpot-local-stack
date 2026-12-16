@@ -1,3 +1,9 @@
+## 0.1.11 (2026-12-16)
+
+### Build
+
+- **deps**: Bump the docker-compose group in /config with 4 updates
+
 ## 0.1.10 (2026-11-29)
 
 ### Bug Fixes
